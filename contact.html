@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Dr Payal N Choksi</title>
+  <meta name="description" content="Contact Dr Payal N Choksi, a 4.9-rated skin care clinic in Surat. Book appointments for advanced acne treatment, laser hair removal, chemical peels, and more.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Dr Payal N Choksi">
+  <meta property="og:description" content="Contact Dr Payal N Choksi, a 4.9-rated skin care clinic in Surat. Book appointments for advanced acne treatment, laser hair removal, chemical peels, and more.">
+  <meta property="og:type" content="website">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN with config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1e3a5f',
+          secondary: '#3b82f6',
+          accent: '#f97316',
+          surface: '#f8fafc',
+          ink: '#0f172a'
+        },
+        fontFamily: {
+          heading: ['Fraunces', 'serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Compact Inline SVG Icon (Placeholder: stylized PNC monogram) -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="6" y="6" width="20" height="20" rx="3"/>
+          <circle cx="16" cy="16" r="5"/>
+          <line x1="6" y1="16" x2="26" y2="16"/>
+        </svg>
+        <span class="text-xl font-heading font-bold tracking-tight">Dr Payal N Choksi</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-primary font-semibold border-b-2 border-primary after:content-[''] after:absolute after:bottom-after:left-0 after:w-0 after:h-0.5 after:transition-all after:duration-300 hover:text-accent">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:098795 08337" class="relative inline-flex items-center rounded-full border-2 border-primary bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-surface transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.2 1.67 2 2 0 0 1-.08.44L2 21.2l4.95-4.95a2 2 0 0 1 2.31-.61 19.79 19.79 0 0 1 8.63 3.07A2 2 0 0 1 22 16.92z"></path></svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full border border-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/10 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden flex flex-col gap-2 p-2" aria-controls="mobileMenu" aria-expanded="false">
+      <span class="h-1 w-full bg-ink rounded-full transition-0.3s"></span>
+      <span class="h-1 w-full bg-ink rounded-full transition-0.3s"></span>
+      <span class="h-1 w-full bg-ink rounded-full transition-0.3s"></span>
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-ink top-0 right-0 w-80 h-full pt-20 px-6 pb-6 transform translate-x-full transition-transform duration-300 ease-in-out" aria-label="Main menu">
+    <button id="mobileCloseBtn" class="absolute top-6 right-6 text-primary-foreground hover:text-accent transition-colors" aria-label="Close menu">&times;</button>
+    <nav class="space-y-6">
+      <a href="index.html" class="block text-2xl font-heading font-bold text-primary-foreground hover:text-accent transition-colors">Home</a>
+      <a href="about.html" class="block text-2xl font-heading font-bold text-primary-foreground hover:text-accent transition-colors">About</a>
+      <a href="services.html" class="block text-2xl font-heading font-bold text-primary-foreground hover:text-accent transition-colors">Services</a>
+      <a href="reviews.html" class="block text-2xl font-heading font-bold text-primary-foreground hover:text-accent transition-colors">Reviews</a>
+      <a href="contact.html" class="block text-2xl font-heading font-bold text-accent">Contact</a>
+    </nav>
+    <!-- CTA in drawer -->
+    <div class="mt-8 pt-8 border-t border-slate-200/50">
+      <a href="tel:098795 08337" class="inline-flex items-center rounded-full border-2 border-primary bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-surface transition-all w-full justify-center">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.5 19.5 0 0 1-6 6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.2 1.67 2 2 0 0 1-.08.44L2 21.2l4.95-4.95a2 2 0 0 1 2.31-.61 19.79 19.79 0 0 1 8.63 3.07A2 2 0 0 1 22 16.92z"></path></svg>
+        Call Now
+      </a>
+      <a href="contact.html" class="mt-4 inline-flex items-center rounded-full border border-accent px-4 py-2 text-sm font-medium text-accent hover:bg-accent/10 w-full justify-center">
+        Book Visit
+      </a>
+    </div>
+  </div>
+
+  <!-- ========================= MAIN CONTENT ========================= -->
+  <main class="pt-24 md:pt-32 pb-24">
+
+    <!-- ============ SECTION: Quick Action Cards ============ -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Click-to-Call Card -->
+        <article class="rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow border border-slate-200/50">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.5 19.5 0 0 1-6 6 19.79 19.79 0 0 1-3.07 8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 1.2 1.67 2 2 0 0 1-.08.44L2 21.2l4.95-4.95a2 2 0 0 1 2.31-.61 19.79 19.79 0 0 1 8.63 3.07A2 2 0 0 1 22 16.92z"></path></svg>
+            <div>
+              <p class="font-medium text-slate-900">Call Now</p>
+              <p class="text-sm text-slate-500">098795 08337</p>
+            </div>
+          </div>
+          <a href="tel:098795 08337" class="text-accent text-sm font-medium hover:underline transition-colors">Connect via call</a>
+        </article>
+
+        <!-- WhatsApp Card -->
+        <article class="rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow border border-slate-200/50">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.01 5.99a2 2 0 0 1 1.41 0l1.83 5.32a2 2 0 0 1 .42 1.83l-5.32 1.83a2 2 0 0 1-1.82-.42L5.27 8.5h1.49l2.26-2.26a2 2 0 0 1 1.82.42l5.32-1.83a2 2 0 0 1 0 1.41l-5.32 1.83z"></path><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10c.5 0 .999-.02 1.49-.06l7.19-7.19a12.8 12.8 0 0 0-2.05-2.05L13 15.06l-4.04-4.04a12.8 12.8 0 0 0-2.05-2.05l7.19-7.19c.5-.5.5-1.02.01-1.52z"></path></svg>
+            <div>
+              <p class="font-medium text-slate-900">WhatsApp</p>
+              <p class="text-sm text-slate-500">91 98795 08337</p>
+            </div>
+          </div>
+          <a href="https://wa.me/919879508337" class="text-accent text-sm font-medium hover:underline transition-colors" target="_blank" rel="noopener">Start chat</a>
+        </article>
+
+        <!-- Business Hours Card -->
+        <article class="rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow border border-slate-200/50">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><path d="M12 22h8"/><path d="M12 2h8"/></svg>
+            <div>
+              <p class="font-medium text-slate-900">Hours</p>
+              <p class="text-sm text-slate-500">Mon - Sat: By Appointment</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">Call for specific hours</p>
+        </article>
+
+        <!-- Address Card -->
+        <article class="rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-xl transition-shadow border border-slate-200/50">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/><path d="M12 6v6l3 3"/></svg>
+            <div>
+              <p class="font-medium text-slate-900">Address</p>
+              <p class="text-sm text-slate-500 line-clamp-2">First floor, hanuman temple, Jash Point, Prasann skin laser hair care clinic, opp. Kshetrapal Dada Marg, Kailash Nagar, Majura Gate, Surat, Gujarat 395002</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Google Maps ============ -->
+    <section class="max-w-7xl mx-auto px-6 mb-12">
+      <h2 class="mb-6 text-2xl font-heading font-bold tracking-tight">Location &amp; Map</h2>
+      <div class="rounded-2xl bg-white overflow-hidden shadow-lg shadow-slate-900/5 border border-slate-200/50">
+        <!-- Embedded Google Maps iframe -->
+        <iframe
+          width="100%"
+          height="450"
+          style="border:0"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Dr%20Payal%20N%20Choksi%20First%20floor%2C%20hanuman%20temple%2C%20Jash%20Point%2C%20Prasann%20skin%20laser%20hair%20care%20clinic%2C%20opp.%20Kshetrapal%20Dada%20Marg%2C%20Kailash%20Nagar%2C%20Majura%20Gate%2C%20Surat%2C%20Gujarat%20395002&output=embed">
+        </iframe>
+        <!-- Direct Open in Google Maps link -->
+        <div class="p-4 bg-primary/5 text-primary text-sm">
+          <a href="https://www.google.com/maps/place/Dr+Payal+N+Choksi/data=!4m7!3m6!1s0x3be04e6f398ad651:0xc08da81194a55684!8m2!3d21.1852942!4d72.821436!16s%2Fg%2F11b5yymb0s" class="font-medium hover:underline transition-colors" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION: Booking / Inquiry Form ============ -->
+    <section class="max-w-3xl mx-auto px-6 mb-12">
+      <h2 class="mb-6 text-2xl font-heading font-bold tracking-tight">Book a Consultation</h2>
+      <form id="bookingForm" novalidate>
+        <div class="grid grid-cols-1 gap-4 mb-4">
+          <div>
+            <label for="fullName" class="block text-sm font-medium mb-2">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400">
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-medium mb-2">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400">
+          </div>
+        </div>
+        <div class="mb-4">
+          <label for="service" class="block text-sm font-medium mb-2">Service Interest</label>
+          <select id="service" name="service" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors appearance-none bg-white placeholder-slate-400">
+            <option value="" disabled>Select a service</option>
+            <option value="Advanced Acne Treatment">Advanced Acne Treatment</option>
+            <option value="Laser Hair Removal">Laser Hair Removal</option>
+            <option value="Chemical Peels">Chemical Peels</option>
+            <option value="Anti-Aging Facials">Anti-Aging Facials</option>
+            <option value="Skin Consultation">Skin Consultation</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mb-4">
+          <div>
+            <label for="preferredDate" class="block text-sm font-medium mb-2">Preferred Date</label>
+            <input type="date" id="preferredDate" name="preferredDate" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400">
+          </div>
+          <div>
+            <label for="preferredTime" class="block text-sm font-medium mb-2">Preferred Time</label>
+            <input type="time" id="preferredTime" name="preferredTime" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400">
+          </div>
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium mb-2">Message (Optional)</label>
+          <textarea id="message" name="message" rows="3" class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors resize-none placeholder-slate-400"></textarea>
+        </div>
+        <button type="submit" class="w-full rounded-2xl bg-primary px-6 py-3 text-white font-medium text-sm font-heading uppercase tracking-wider hover:bg-accent/90 transition-colors">
+          Submit Request
+        </button>
+      </form>
+      <div id="formStatus" class="mt-6 hidden p-4 rounded-2xl" role="alert"></div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-ink text-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+        <!-- Brand Summary -->
+        <div>
+          <h3 class="font-heading font-bold text-lg mb-4">Dr Payal N Choksi</h3>
+          <p class="text-slate-400 text-sm">Dedicated dermatology clinic offering advanced skin treatments with a focus on clinical excellence and patient comfort.</p>
+        </div>
+        <!-- Quick Links -->
+        <nav>
+          <h4 class="font-medium mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-400 text-xs">
+        <p>First floor, hanuman temple, Jash Point, Prasann skin laser hair care clinic, opp. Kshetrapal Dada Marg, Kailash Nagar, Majura Gate, Surat, Gujarat 395002</p>
+        <p>Phone: 098795 08337 | WhatsApp: 91 98795 08337</p>
+        <p>&copy; 2024 Dr Payal N Choksi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= FLOATING WHATSAPP & SCRIPTS ========================= -->
+  <button id="floatingWhatsAppBtn" class="fixed bottom-6 right-6 z-50 rounded-full bg-accent p-3 hover:bg-primary/90 transition-colors shadow-lg shadow-slate-900/5" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M2.01 5.99a2 2 0 0 1 1.41 0l1.83 5.32a2 2 0 0 1 .42 1.83l-5.32 1.83a2 2 0 0 1-1.82-.42L5.27 8.5h1.49l2.26-2.26a2 2 0 0 1 1.82.42l5.32-1.83a2 2 0 0 1 0 1.41l-5.32 1.83z"/><path d="M20.84 4.41a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+  </button>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('translate-x-full');
+      mobileMenu.classList.add('translate-x-0');
+      mobileMenu.setAttribute('aria-expanded', 'true');
+    });
+
+    mobileCloseBtn.addEventListener('click', () => {
+      mobileMenu.classList.add('translate-x-full');
+      mobileMenu.classList.remove('translate-x-0');
+      mobileMenu.setAttribute('aria-expanded', 'false');
+    });
+
+    // Close drawer on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenu.classList.remove('translate-x-0');
+        mobileMenu.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Floating WhatsApp Button
+    const waUrl = 'https://wa.me/919879508337';
+    const floatingWhatsAppBtn = document.getElementById('floatingWhatsAppBtn');
+    floatingWhatsAppBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.open(waUrl, '_blank');
+    });
+
+    // Form Submission Handling
+    const bookingForm = document.getElementById('bookingForm');
+    const formStatus = document.getElementById('formStatus');
+
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const preferredDate = document.getElementById('preferredDate').value;
+      const preferredTime = document.getElementById('preferredTime').value;
+      const message = document.getElementById('message').value.trim();
+
+      // Vanilla JS validation
+      if (!fullName || !phone || !service || !preferredDate || !preferredTime) {
+        showFormStatus('Please fill in all required fields.', 'error');
+        return;
+      }
+
+      // Prepare WhatsApp pre-filled text
+      const waText = `Hi Dr Payal N Choksi, I would like to book a consultation.\\nName: ${fullName}\\nPhone: ${phone}\\nService: ${service}\\nPreferred Date: ${preferredDate}\\nPreferred Time: ${preferredTime}\\nMessage: ${message || 'No additional message'}`;
+
+      // Show inline confirmation
+      formStatus.className = 'hidden p-4 rounded-2xl bg-primary text-white';
+      formStatus.setAttribute('role', 'alert');
+      formStatus.innerHTML = `
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11l-5-5a1.995 1.995 0 0 0-2.83 0L12 15.83l-5 5a1.995 1.995 0 0 0-2.83 0L2 11"/></svg>
+        <p class="font-medium mt-2">Booking request submitted successfully!</p>
+        <p class="text-xs mt-1">A WhatsApp message draft is being prepared. Click <a href="${waUrl}?text= ${encodeURIComponent(waText)}" class="text-primary hover:underline" target="_blank">here</a> to send.</p>
+      `;
+      formStatus.classList.remove('hidden');
+
+      // Reset form after a moment
+      setTimeout(() => {
+        bookingForm.reset();
+        formStatus.classList.add('hidden');
+      }, 5000);
+    });
+
+    function showFormStatus(message, type) {
+      formStatus.className = `hidden p-4 rounded-2xl ${type === 'error' ? 'bg-red-500 text-white' : 'bg-primary text-white'}`;
+      formStatus.setAttribute('role', 'alert');
+      formStatus.innerHTML = `<p class="font-medium">${message}</p>`;
+      formStatus.classList.remove('hidden');
+      setTimeout(() => formStatus.classList.add('hidden'), 3000);
+    }
+  </script>
+
+  <!-- ========================= Intersection Observer ========================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Reveal sections (ensure they have visibility: visible by default)
+      document.querySelectorAll('section').forEach(section => {
+        section.style.opacity = '1';
+        section.style.transform = 'translateY(0)';
+        section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(section);
+      });
+    });
+  </script>
+
+</body>
+</html>
